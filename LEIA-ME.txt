@@ -1,0 +1,10 @@
+RECOIL OVERLAY (MK14) - como gerar o APK pelo celular
+
+1. Crie conta no github.com e um repositorio novo (pode ser privado).
+2. Envie TODO o conteudo desta pasta (Add file > Upload files), mantendo as pastas,
+   inclusive .github/workflows/build.yml.
+3. Aba Actions > "build" > Run workflow. Espere uns 3-5 minutos.
+4. Abra a execucao concluida > Artifacts > recoil-overlay-apk > baixe o zip, extraia, instale o app-debug.apk.
+5. Abra o app e siga os passos na tela.
+
+No PC: abra esta pasta no Android Studio e use Build > Build APK.
